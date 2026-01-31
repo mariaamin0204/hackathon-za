@@ -1,0 +1,21 @@
+/* 1000px se chhoti screen */
+@media (max-width: 1000px) {
+
+  .content-section h1{
+    margin-top: 10%;
+  }
+
+  .popup-image{
+    margin-top: -65px;
+    width: 22%;
+    margin-right: 10px;
+  }
+
+  .benefits {
+    margin-bottom: 18%;
+  }
+
+  .insta-icon{
+   bottom: -20%;
+  }
+}

@@ -1,0 +1,17 @@
+@media (max-width: 520px){
+
+  .big-image{
+    width: 55%;
+  }
+
+  .side-images{
+    width: 34%;
+    margin-left: -23px;
+    
+  }
+.insta-icon{
+  margin-left: 25px;
+  bottom: -14% !important;
+}
+ 
+}
